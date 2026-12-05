@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  color: #fff;
+}
+
+/* Container */
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  color: #ff9800;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.form {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  display: inline-block;
+  box-shadow: 0 0 20px rgba(255, 152, 0, 0.2);
+}
+
+.form input,
+.form select {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 220px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+button {
+  background: linear-gradient(45deg, #ff9800, #ff5722);
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Task Cards */
+.task-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.task-card {
+  background: rgba(255, 255, 255, 0.05);
+  margin: 10px;
+  padding: 20px;
+  border-radius: 15px;
+  width: 220px;
+  text-align: left;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  transition: 0.3s;
+}
+
+.task-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Priority Colors */
+.task-card.Low {
+  border-left: 5px solid green;
+}
+
+.task-card.Medium {
+  border-left: 5px solid orange;
+}
+
+.task-card.High {
+  border-left: 5px solid red;
+}
+
+.task-card span {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+.task-card.Completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
